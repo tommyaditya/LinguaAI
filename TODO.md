@@ -1,2 +1,0 @@
-- [x] Ubah width .logo ke 300px (1.5x dari 200px)
-- [x] Test ukuran logo dan keseimbangan
