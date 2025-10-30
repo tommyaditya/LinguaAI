@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nickname - LinguaAI</title>
+    <link rel="stylesheet" href="../style/style.css">
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const continueBtn = document.querySelector('.btn-continue');
+            const nicknameInput = document.querySelector('.nickname-input');
+
+            if (continueBtn && nicknameInput) {
+                continueBtn.addEventListener('click', function() {
+                    const nickname = nicknameInput.value.trim();
+                    if (nickname === '') {
+                        alert('Please enter your nickname before continuing.');
+                        return;
+                    }
+                    // Simpan nickname ke localStorage sebagai string
+                    localStorage.setItem('userNickname', nickname);
+                    // Navigasi ke klasifikasi.html
+                    window.location.href = 'language.html';
+                });
+            }
+        });
+    </script>
+</head>
+<body class="nickname-page">
+    <div class="nickname-container">
+        <div class="form-section">
+            <div class="form-top">
+                <h1 class="nickname-title">Welcome</h1>
+                <p class="nickname-subtitle">What is your nickname?</p>
+                <input type="text" class="nickname-input" placeholder="Enter your nickname">
+            </div>
+            <button class="btn-continue">Continue</button>
+        </div>
+        <div class="logo-section">
+            <img src="../assets/LinguaAi-removebg-preview.png" alt="LinguaAI Logo" class="nickname-logo">
+            <p class="nickname-description">This section functions as an initial form to identify the user based on their nickname before entering the main page of the application.</p>
+        </div>
+    </div>
+</body>
+</html>

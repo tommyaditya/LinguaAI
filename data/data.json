@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "nickname": "JohnDoe",
+      "timestamp": "2023-10-01T10:00:00Z"
+    },
+    {
+      "nickname": "JaneSmith",
+      "timestamp": "2023-10-02T11:00:00Z"
+    }
+  ]
+}
